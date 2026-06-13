@@ -1,0 +1,17 @@
+{
+  "name": "adaptive-brightness-applet",
+  "version": "1.0.0",
+  "description": "Cinnamon applet for adaptive brightness control",
+  "scripts": {
+    "lint": "eslint files/adaptive-brightness@el-musleh/applet.js",
+    "lint:fix": "eslint files/adaptive-brightness@el-musleh/applet.js --fix",
+    "test": "node test/test_algorithms.js",
+    "test:applet": "node test/test_applet.js",
+    "test:cli": "test/test_cli.sh",
+    "test:all": "node test/test_algorithms.js && node test/test_applet.js && test/test_cli.sh",
+    "test:production": "./TEST_PRODUCTION.sh"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0"
+  }
+}
